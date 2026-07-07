@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+title: "SEO Launch Resonance — Claude Code skill for fast organic growth"
+description: "A Claude Code skill that turns a launch into an organic-search spike: channel × content × demand. Yandex Webmaster + Google Search Console, landing waves, freshness, attribution."
+plugins:
+  - jekyll-seo-tag
